@@ -8,5 +8,52 @@ Untuk membuat aplikasi Buku Alamat dengan angular telah disediakan tamplate Desa
 Langkah pembuatan project angular dapat dipelajari pada materi sebelumnya ([Membuat Project Baru Pada Angular](https://github.com/Regina180016055/Tekwebuad_1800016055/wiki/Instalasi-Angular-pada-Windows-10)), kemudian membuat project dengan nama BukuAlamat(bebas) dan langsung menggunakan project yang telah dibuat.
 
 ### 2. Menginstall Template Desain User Interface
-Mengistall template UI dengan memasukkan perintah _"ng add @angular/materials"_ pada cmd yang telah berada pada lokasi tempat file project yang telah dibuat (BukuAlamat). Kemudian akan muncul tawaran routing dan ketik y (yes) atau menyetujui. Setelah itu muncul daftar beberapa jenis template UI yang siap untuk dipilih sesuai dengan keinginan pengguna. Lalu, proses instalasi berjalan dan berakhir dengan statemant Succesfull yang menandakan bahwa install berhasil.
+Mengistall template UI dengan memasukkan perintah _"ng add @angular/materials"_ pada cmd yang telah berada pada lokasi tempat file project yang telah dibuat (BukuAlamat). Kemudian akan muncul tawaran routing dan ketik y (yes) atau menyetujui. Setelah itu muncul daftar beberapa jenis template UI yang siap untuk dipilih sesuai dengan keinginan pengguna. Lalu, proses instalasi berjalan dan berakhir dengan statemant _successfully_ yang menandakan bahwa install berhasil.
+
+### 3. Menggunakan Template yang Telah di Tambahkan
+* Memasukkan modul komponen Material Desain kedalam modul app.module.ts
+* Memasukkan komponen desain pada app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+
+### 4. Membuat Desain User Interface
+Tahapan ini dapat berguna dalam langkah selanjutnya, karena pengguna akan lebih terarah dan terkoordinir sesuai desain UI yang telah dibuat untuk membuat aplikasi.
+
+### 5. Membuat Toolbar dan Button Tambah Alamat
+* Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+* Tambahkan modul komponen Button pada app.module.ts
+* Tambahkan button pada app.component.html didalam Toolbar
+
+### 6. Membuat Card Daftar Alamat
+Untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
+* Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+* Membuat desain card pada app.component.html
+* Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah:
+
+### 7. Membuat List Menu Terdiri dari Submenu Detail, Edit, dan Delete
+* Tambahkan kode pada app.module.ts berikut ini:
+* Tambahkan kode pada app.component.html berikut ini:
+
+### 8. Menambahkan Sub-Isi pada Penambahan Alamat
+Ketika mengklik button tambah alamat maka akan muncul form pengisian data.
+* Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
+* Membuat Component baru untuk membuat desain dialog. Melalui cmd, masukkan perintah _**"ng generate component tambah-alamat"**_. Pastikan telah berada pada lokasi tempat project berada.  Perintah tersebut akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
+* Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
+* Menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts. 
+* Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+* Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+* Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Untuk menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar.
+
+### 9. Menambahkan Sub-Isi pada Submenu Detail Alamat
+* Buatlah komponen baru dengan menuliskan perintah _**"ng generate component detail-alamat"**_  pada terminal. Pastikan telah berada pada lokasi project yang telah dibuat (BukuAlamat)
+* Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+* Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts dan tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+* Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+
+### 10. Menambahkan Sub-Isi pada Submenu Delete
+* Membuat komponen dialog-konfirmasi menggunakan perintah _**"ng g c dialog-konfirmasi"**_. Untuk membuat komponen baru pada Angular.
+* 
+
+ 
+
+ 
+
 
