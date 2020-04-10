@@ -50,6 +50,27 @@ Ketika mengklik button tambah alamat maka akan muncul form pengisian data.
 
 ### 10. Menambahkan Sub-Isi pada Submenu Delete
 * Membuat komponen dialog-konfirmasi menggunakan perintah _**"ng g c dialog-konfirmasi"**_. Untuk membuat komponen baru pada Angular.
+* Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+* Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+* Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts
+* Menambahkan kondisi
+
+### 11. Menambahkan Sub-Isi pada Submenu Edit Data
+Tidak perlu membuat material component baru karena, memanfaatkan desain UI membuat data baru untuk keperluan edit data.
+
+### 12. Membuat API menggunakan Codeigniter
+* Instalasi Codeigniter
+* Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
+
+### 13. Mengatur Koneksi HTTP Angular
+* Memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut: 
+* Membuat api.service.ts dengan menjalankan perintah _**"ng g service api"**_ melalui terminal. Akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts.
+* Tuliskan kode berikut ini pada file api.service.ts
+* Membuat fungsi pada api.service.ts. Perhatikan kode berikut:
+* Tambahkan kode berikut ini pada file app.component.ts
+* Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+
+### 14. Menampilkan Data Server
 * 
 
  
