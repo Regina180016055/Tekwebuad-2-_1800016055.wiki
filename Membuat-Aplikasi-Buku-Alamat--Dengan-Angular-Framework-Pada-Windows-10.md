@@ -1,0 +1,2 @@
+# Membuat Aplikasi Buku Alamat  Dengan Angular Framework
+Pada pertemuan kali ini akan membuat aplikasi sederhana, yaitu aplikasi Buku Alamat yang akan memungkinkan dapat menambah data, menghapus data, mengedit data, dan menampilkan detail data. Aplikasi Buku Alamat termasuk aplikasi yang sederhana dan sangat sesuai bagi orang yang baru mengenal penggunaan Angular Framework, sehingga dengan latihan membuat aplikasi Buku Alamat dapat menjadi pembelajaran untuk lebih memahami sistem kerja dari Angular Framework.
