@@ -70,9 +70,20 @@ Tidak perlu membuat material component baru karena, memanfaatkan desain UI membu
 * Tambahkan kode berikut ini pada file app.component.ts
 * Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
 
-### 14. Menampilkan Data Server
-* 
+### 14. Menyediakan Data pada API
+* Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. Nmun, dapat juga membuat database baru dengan menggunakan aplikasi SqlYog.
+* Menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+* Buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
 
+### 15. Menampilkan Data pada Aplikasi Angular
+* Update file api.service.ts sehingga menjadi seperti kode berikut:
+* Update file app.component.ts
+* Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser dengan menekan _**ctrl + shift + i**_
+* Update file app.component.html sehingga seperti pada kode berikut:
+
+### 16. Menambahkan Data Baru
+* Buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
+* 
  
 
  
