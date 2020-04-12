@@ -83,7 +83,33 @@ Tidak perlu membuat material component baru karena, memanfaatkan desain UI membu
 
 ### 16. Menambahkan Data Baru
 * Buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
-* 
+* Buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
+* Buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
+
+### 17. Membuat List Daftar Alamat Otomatis Diperbarui
+* Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu menyimpannya, dialog akan ditutup otomatis oleh perintah this.dialogRef.close(true); yang ada pada langkah ke-2. Tapi setelah dialog tertutup data baru tersebut belum masuk ke daftar alamat. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
+
+### 18. Menampilkan Data
+* Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html
+* Buka file app.component.ts dan sesuaikan kode dengan kode berikut:
+* Buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+* Buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
+
+### 19. Memperbarui Data
+* Buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+* Sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
+* Sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+* Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+
+### 20. Menghapus Data
+* Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+* Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+
+### 21.  Mendistribusikan Aplikasi ke Website
+* Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah _**"ng build --base-href ./"**_ dengan cmd pada lokasi tempat file project angular berada. Kemudian, akan tercipta folder _*dist*_ pada proyek Angular.
+* Pindahkan isi folder dist pada folder _*htdocs*_ pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat _*localhost/buku-alamat(nama project yang telah dibuat)*_. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+* File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
+
  
 
  
