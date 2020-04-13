@@ -6,21 +6,34 @@ Untuk membuat aplikasi Buku Alamat dengan angular telah disediakan tamplate Desa
 
 ### 1. Membuat Project Angular Baru 
 Langkah pembuatan project angular dapat dipelajari pada materi sebelumnya ([Membuat Project Baru Pada Angular](https://github.com/Regina180016055/Tekwebuad_1800016055/wiki/Instalasi-Angular-pada-Windows-10)), kemudian membuat project dengan nama BukuAlamat(bebas) dan langsung menggunakan project yang telah dibuat.
+_**Permasalahan : **_ Pada saat membuat file project angular baru koneksi internet harus stabil apabila tidak akan terjadi error, error juga dapat terjadi karena ada kesalahan pada nmp.
+_**Solusi :**_ Cara mengatasi adalah memasukkan perintah _**"ng cache clean --force"**_ pada cmd lalu intall kembali npm dengan perintah _**"npm install"**_ dan pastikan koneksi internet stabil.
+![image](https://user-images.githubusercontent.com/62317330/79082109-deb02780-7d55-11ea-96c3-65ed7962664f.png)
 
 ### 2. Menginstall Template Desain User Interface
-Mengistall template UI dengan memasukkan perintah _"ng add @angular/materials"_ pada cmd yang telah berada pada lokasi tempat file project yang telah dibuat (BukuAlamat). Kemudian akan muncul tawaran routing dan ketik y (yes) atau menyetujui. Setelah itu muncul daftar beberapa jenis template UI yang siap untuk dipilih sesuai dengan keinginan pengguna. Lalu, proses instalasi berjalan dan berakhir dengan statemant _successfully_ yang menandakan bahwa install berhasil.
+Mengistall template UI dengan memasukkan perintah _"ng add @angular/materials"_ pada cmd yang telah berada pada lokasi tempat file project yang telah dibuat (BukuAlamat). Kemudian akan muncul tawaran routing dan ketik y (yes) atau menyetujui. Setelah itu muncul daftar beberapa jenis template UI yang siap untuk dipilih sesuai dengan keinginan pengguna. Lalu, proses instalasi berjalan dan berakhir dengan adanya beberapa file yang berhasil terinstall.
 
-### 3. Menggunakan Template yang Telah di Tambahkan
-* Memasukkan modul komponen Material Desain kedalam modul app.module.ts
+![image](https://user-images.githubusercontent.com/62317330/79083173-0f488f00-7d5f-11ea-8832-8eed0df940de.png)
+
+### 3. Menggunakan Template yang Telah di Tambahkan/install
+* Memasukkan modul komponen Material Desain kedalam modul app.module.ts seperti pada gambar dibawah ini.
+![image](https://user-images.githubusercontent.com/62317330/79083554-8a12a980-7d61-11ea-92ab-01268b399995.png)
+![image](https://user-images.githubusercontent.com/62317330/79083559-90088a80-7d61-11ea-80e6-cd7fb5f693b1.png)
 * Memasukkan komponen desain pada app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+![image](https://user-images.githubusercontent.com/62317330/79083641-1a50ee80-7d62-11ea-963e-39d3e6062d2a.png)
 
 ### 4. Membuat Desain User Interface
 Tahapan ini dapat berguna dalam langkah selanjutnya, karena pengguna akan lebih terarah dan terkoordinir sesuai desain UI yang telah dibuat untuk membuat aplikasi.
+![image](https://user-images.githubusercontent.com/62317330/79083774-cdb9e300-7d62-11ea-9361-5cd973729bdc.png)
 
 ### 5. Membuat Toolbar dan Button Tambah Alamat
-* Tambahkan CSS pada file app.component.css dengan kode berikut ini:
+* Tambahkan CSS pada file app.component.css dengan kode seperti gambar dibawah ini
+![image](https://user-images.githubusercontent.com/62317330/79083939-be876500-7d63-11ea-9605-a76c4085234e.png)
 * Tambahkan modul komponen Button pada app.module.ts
+![image](https://user-images.githubusercontent.com/62317330/79084107-9ea47100-7d64-11ea-813b-60473a14a7ad.png)
+![image](https://user-images.githubusercontent.com/62317330/79084131-bbd93f80-7d64-11ea-8177-39830988304f.png)
 * Tambahkan button pada app.component.html didalam Toolbar
+![image](https://user-images.githubusercontent.com/62317330/79084183-fd69ea80-7d64-11ea-8bee-3c3bec3bf8b4.png)
 
 ### 6. Membuat Card Daftar Alamat
 Untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
@@ -111,7 +124,7 @@ Tidak perlu membuat material component baru karena, memanfaatkan desain UI membu
 * File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
 
  
-
+### Referensi : [http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#0](http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#0)
  
 
 
