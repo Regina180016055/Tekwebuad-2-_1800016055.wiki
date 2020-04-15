@@ -133,34 +133,51 @@ bagian preview, lalu status -- OK pertanda bahwa berhasil.
 
 ### 16. Menambahkan Data Baru
 * Buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62317330/79352948-06c5a380-7f6d-11ea-9959-7a548da6acd9.png)
 * Buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
+![image](https://user-images.githubusercontent.com/62317330/79353055-265ccc00-7f6d-11ea-9140-0c5485b0950f.png)
 * Buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
-
+![image](https://user-images.githubusercontent.com/62317330/79353238-5e640f00-7f6d-11ea-978a-6ec9d8853095.png)
+* Tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut:
+![image](https://user-images.githubusercontent.com/62317330/79353534-c286d300-7f6d-11ea-93c0-6e1dedfbc100.png)
 
 ### 17. Membuat List Daftar Alamat Otomatis Diperbarui
 * Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu menyimpannya, dialog akan ditutup otomatis oleh perintah this.dialogRef.close(true); yang ada pada langkah ke-2. Tapi setelah dialog tertutup data baru tersebut belum masuk ke daftar alamat. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62317330/79353626-e1856500-7f6d-11ea-98cb-15d5fd5ed6a9.png)
 
 ### 18. Menampilkan Data
 * Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html
+![image](https://user-images.githubusercontent.com/62317330/79354393-ed255b80-7f6e-11ea-896e-f217376b25b4.png)
 * Buka file app.component.ts dan sesuaikan kode dengan kode berikut:
+![image](https://user-images.githubusercontent.com/62317330/79354501-11813800-7f6f-11ea-97a8-6d8598395c50.png)
 * Buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut:
+![image](https://user-images.githubusercontent.com/62317330/79354651-3f667c80-7f6f-11ea-846e-5456a221a715.png)
 * Buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini:
+![image](https://user-images.githubusercontent.com/62317330/79354714-5ad18780-7f6f-11ea-813c-ee4927ee7b42.png)
 
 ### 19. Memperbarui Data
 * Buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
+![image](https://user-images.githubusercontent.com/62317330/79354889-93716100-7f6f-11ea-9f7f-7e2cd2e58003.png)
 * Sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut:
+![image](https://user-images.githubusercontent.com/62317330/79355277-04b11400-7f70-11ea-8199-d99fcebae3fb.png)
 * Sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini:
+![image](https://user-images.githubusercontent.com/62317330/79355375-26120000-7f70-11ea-9a93-1a3368585817.png)
 * Sesuaikan kode pada app.component.ts menjadi seperti berikut ini:
+![image](https://user-images.githubusercontent.com/62317330/79355793-b7817200-7f70-11ea-804a-bc6b965bc760.png)
 
 ### 20. Menghapus Data
 * Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
+![image](https://user-images.githubusercontent.com/62317330/79355972-f283a580-7f70-11ea-909c-7a0ebd0d2360.png)
 * Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.
+![image](https://user-images.githubusercontent.com/62317330/79356033-07f8cf80-7f71-11ea-855b-4de2a3d7bf2f.png)
 
 ### 21.  Mendistribusikan Aplikasi ke Website
 * Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah _**"ng build --base-href ./"**_ dengan cmd pada lokasi tempat file project angular berada. Kemudian, akan tercipta folder _*dist*_ pada proyek Angular.
-* Pindahkan isi folder dist pada folder _*htdocs*_ pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat _*localhost/buku-alamat(nama project yang telah dibuat)*_. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+![image](https://user-images.githubusercontent.com/62317330/79356206-3b3b5e80-7f71-11ea-8670-f544648d6bad.png)
+* Pindahkan isi folder dist pada folder _*htdocs*_ pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat(nama project). Akses melalui browser dengan alamat _*localhost/buku-alamat(nama project yang telah dibuat)*_. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web.
+![image](https://user-images.githubusercontent.com/62317330/79356496-9f5e2280-7f71-11ea-8768-42d8b2534f02.png)
 * File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
-
+![image](https://user-images.githubusercontent.com/62317330/79356553-b3a21f80-7f71-11ea-9e30-05d8ff10cf6f.png)
  
 ### Referensi : [http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#0](http://labs.ruang-ekspresi.id/materi/codestory-buku-alamat-angular-codeigniter/#0)
  
