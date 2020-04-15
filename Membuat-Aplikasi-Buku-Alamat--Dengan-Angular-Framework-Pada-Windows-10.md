@@ -72,36 +72,55 @@ Ketika mengklik button tambah alamat maka akan muncul form pengisian data.
 
 ### 9. Menambahkan Sub-Isi pada Submenu Detail Alamat
 * Buatlah komponen baru dengan menuliskan perintah _**"ng generate component detail-alamat"**_  pada terminal. Pastikan telah berada pada lokasi project yang telah dibuat (BukuAlamat)
+![image](https://user-images.githubusercontent.com/62317330/79344936-0b855a00-7f63-11ea-9172-64c692b28b6b.png)
 * Tambahkan kode HTML berikut ini pada detail-alamat.component.html:
+![image](https://user-images.githubusercontent.com/62317330/79345219-67e87980-7f63-11ea-90e9-d3724ba9e37f.png)
 * Tambahkan komponen DetailAlamatComponent pada EntryComponents dalam file app.module.ts dan tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog.
+![image](https://user-images.githubusercontent.com/62317330/79345702-0674da80-7f64-11ea-80fa-adde92893b18.png)
 * Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu.
+![image](https://user-images.githubusercontent.com/62317330/79345803-273d3000-7f64-11ea-89a8-e40f5672d51b.png)
 
 ### 10. Menambahkan Sub-Isi pada Submenu Delete
 * Membuat komponen dialog-konfirmasi menggunakan perintah _**"ng g c dialog-konfirmasi"**_. Untuk membuat komponen baru pada Angular.
+![image](https://user-images.githubusercontent.com/62317330/79346185-a3377800-7f64-11ea-868d-c9a9fbf912dd.png)
 * Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+![image](https://user-images.githubusercontent.com/62317330/79346331-cc580880-7f64-11ea-9818-7e4ee2648b8f.png)
 * Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+![image](https://user-images.githubusercontent.com/62317330/79346463-ff9a9780-7f64-11ea-9276-634ad2ebd448.png)
 * Menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts
-* Menambahkan kondisi
+![image](https://user-images.githubusercontent.com/62317330/79346642-2fe23600-7f65-11ea-9fa3-ea9fcf27f184.png)
 
 ### 11. Menambahkan Sub-Isi pada Submenu Edit Data
 Tidak perlu membuat material component baru karena, memanfaatkan desain UI membuat data baru untuk keperluan edit data.
+![image](https://user-images.githubusercontent.com/62317330/79346900-7fc0fd00-7f65-11ea-9b01-71041a48e1cf.png)
 
 ### 12. Membuat API menggunakan Codeigniter
 * Instalasi Codeigniter
 * Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
+![image](https://user-images.githubusercontent.com/62317330/79347052-be56b780-7f65-11ea-9ac1-83f5ee7594b6.png)
 
 ### 13. Mengatur Koneksi HTTP Angular
-* Memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut: 
+* Memasang modul HTTP pada app.module.ts. Untuk memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut:
+![image](https://user-images.githubusercontent.com/62317330/79347325-22797b80-7f66-11ea-8569-b021306eba61.png)
 * Membuat api.service.ts dengan menjalankan perintah _**"ng g service api"**_ melalui terminal. Akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts.
+![image](https://user-images.githubusercontent.com/62317330/79347834-ba776500-7f66-11ea-919e-c555de9ff679.png)
 * Tuliskan kode berikut ini pada file api.service.ts
+![image](https://user-images.githubusercontent.com/62317330/79348007-f7435c00-7f66-11ea-8420-48cbf2e0788c.png)
 * Membuat fungsi pada api.service.ts. Perhatikan kode berikut:
 * Tambahkan kode berikut ini pada file app.component.ts
-* Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut:
+![image](https://user-images.githubusercontent.com/62317330/79348112-2063ec80-7f67-11ea-976e-064959e056d2.png)
+* Jalankan aplikasi Angular dan periksa halaman console(_*ctrl+shift+i*_) pada browser. Fokus pada bagian Network dan buka 
+bagian preview, lalu status -- OK pertanda bahwa berhasil.
 
 ### 14. Menyediakan Data pada API
 * Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. Nmun, dapat juga membuat database baru dengan menggunakan aplikasi SqlYog.
+![image](https://user-images.githubusercontent.com/62317330/79348782-0971ca00-7f68-11ea-86b2-7406004e09c3.png)
+
+![image](https://user-images.githubusercontent.com/62317330/79349011-5786cd80-7f68-11ea-8528-4ccf7d7827a4.png)
 * Menyediakan Data pada API Codeigniter agar API yang kita buat dapat membaca data yang tersimpan dalam Mysql database maka perlu dilakukan pengaturan koneksi database pada Codeigniter. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.
+![image](https://user-images.githubusercontent.com/62317330/79349241-99b00f00-7f68-11ea-9bf8-a489e5f0252f.png)
 * Buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+![image](https://user-images.githubusercontent.com/62317330/79349428-c95f1700-7f68-11ea-9dc9-f0406355b27c.png)
 
 ### 15. Menampilkan Data pada Aplikasi Angular
 * Update file api.service.ts sehingga menjadi seperti kode berikut:
