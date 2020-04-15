@@ -20,10 +20,12 @@ Mengistall template UI dengan memasukkan perintah _"ng add @angular/materials"_ 
 ![image](https://user-images.githubusercontent.com/62317330/79083554-8a12a980-7d61-11ea-92ab-01268b399995.png)
 ![image](https://user-images.githubusercontent.com/62317330/79083559-90088a80-7d61-11ea-80e6-cd7fb5f693b1.png)
 * Memasukkan komponen desain pada app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+
 ![image](https://user-images.githubusercontent.com/62317330/79083641-1a50ee80-7d62-11ea-963e-39d3e6062d2a.png)
 
 ### 4. Membuat Desain User Interface
 Tahapan ini dapat berguna dalam langkah selanjutnya, karena pengguna akan lebih terarah dan terkoordinir sesuai desain UI yang telah dibuat untuk membuat aplikasi.
+
 ![image](https://user-images.githubusercontent.com/62317330/79083774-cdb9e300-7d62-11ea-9361-5cd973729bdc.png)
 
 ### 5. Membuat Toolbar dan Button Tambah Alamat
@@ -38,22 +40,35 @@ Tahapan ini dapat berguna dalam langkah selanjutnya, karena pengguna akan lebih 
 ### 6. Membuat Card Daftar Alamat
 Untuk menampilkan data alamat. Komponen yang dugunakan adalah Card, List, Icon, dan Button.
 * Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+![image](https://user-images.githubusercontent.com/62317330/79341434-5d77b100-7f5e-11ea-9f3f-078dfe434a52.png)
 * Membuat desain card pada app.component.html
-* Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah:
+![image](https://user-images.githubusercontent.com/62317330/79342398-aaa85280-7f5f-11ea-90ec-f3b2b71e59c4.png)
+* Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+![image](https://user-images.githubusercontent.com/62317330/79342492-c9a6e480-7f5f-11ea-87e8-bdb80576dfbf.png)
 
 ### 7. Membuat List Menu Terdiri dari Submenu Detail, Edit, dan Delete
-* Tambahkan kode pada app.module.ts berikut ini:
-* Tambahkan kode pada app.component.html berikut ini:
+* Tambahkan kode pada app.module.ts 
+![image](https://user-images.githubusercontent.com/62317330/79342682-04108180-7f60-11ea-9b05-7d7e73413eb8.png)
+* Tambahkan kode pada app.component.html
+![image](https://user-images.githubusercontent.com/62317330/79342839-37eba700-7f60-11ea-88b8-7a74297d2268.png)
 
 ### 8. Menambahkan Sub-Isi pada Penambahan Alamat
 Ketika mengklik button tambah alamat maka akan muncul form pengisian data.
 * Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
-* Membuat Component baru untuk membuat desain dialog. Melalui cmd, masukkan perintah _**"ng generate component tambah-alamat"**_. Pastikan telah berada pada lokasi tempat project berada.  Perintah tersebut akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut:
+![image](https://user-images.githubusercontent.com/62317330/79343081-89943180-7f60-11ea-820c-2321bcec40e3.png)
+* Membuat Component baru untuk membuat desain dialog. Melalui cmd, masukkan perintah _**"ng generate component tambah-alamat"**_. Pastikan telah berada pada lokasi tempat project berada.  Perintah tersebut akan membuat beberapa file secara otomatis seperti tampak pada gambar berikut.
+![image](https://user-images.githubusercontent.com/62317330/79343157-a597d300-7f60-11ea-9a71-1393696b4522.png)
 * Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah:
-* Menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts. 
+![image](https://user-images.githubusercontent.com/62317330/79343419-f4456d00-7f60-11ea-86b6-9e78d4e70854.png)
+* Menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts dengan mmebuat EntryComponent dengan manual.
+![image](https://user-images.githubusercontent.com/62317330/79343483-06271000-7f61-11ea-9813-992643834b31.png)
 * Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+![image](https://user-images.githubusercontent.com/62317330/79344034-d4627900-7f61-11ea-83e5-3163d3d93d40.png)
+![image](https://user-images.githubusercontent.com/62317330/79344045-d88e9680-7f61-11ea-9cc3-3419b6110bab.png)
 * Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts.
+![image](https://user-images.githubusercontent.com/62317330/79344230-1f7c8c00-7f62-11ea-948a-7286b69cdec3.png)
 * Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. Untuk menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar.
+![image](https://user-images.githubusercontent.com/62317330/79344369-518dee00-7f62-11ea-945c-bab8e2f7c35f.png)
 
 ### 9. Menambahkan Sub-Isi pada Submenu Detail Alamat
 * Buatlah komponen baru dengan menuliskan perintah _**"ng generate component detail-alamat"**_  pada terminal. Pastikan telah berada pada lokasi project yang telah dibuat (BukuAlamat)
