@@ -124,14 +124,18 @@ bagian preview, lalu status -- OK pertanda bahwa berhasil.
 
 ### 15. Menampilkan Data pada Aplikasi Angular
 * Update file api.service.ts sehingga menjadi seperti kode berikut:
+![image](https://user-images.githubusercontent.com/62317330/79350002-7b96de80-7f69-11ea-8aee-9b77ef12a142.png)
 * Update file app.component.ts
-* Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser dengan menekan _**ctrl + shift + i**_
+![image](https://user-images.githubusercontent.com/62317330/79350002-7b96de80-7f69-11ea-8aee-9b77ef12a142.png)
+* Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser dengan menekan _**ctrl + shift + i**_. Apabila muncul data yang telah dimasukkan kedalam mysql maka proses berjalan dengan lancar.
 * Update file app.component.html sehingga seperti pada kode berikut:
+![image](https://user-images.githubusercontent.com/62317330/79350979-b3525600-7f6a-11ea-8c33-613f2f563c58.png)
 
 ### 16. Menambahkan Data Baru
 * Buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini:
 * Buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
 * Buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini:
+
 
 ### 17. Membuat List Daftar Alamat Otomatis Diperbarui
 * Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu menyimpannya, dialog akan ditutup otomatis oleh perintah this.dialogRef.close(true); yang ada pada langkah ke-2. Tapi setelah dialog tertutup data baru tersebut belum masuk ke daftar alamat. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini:
